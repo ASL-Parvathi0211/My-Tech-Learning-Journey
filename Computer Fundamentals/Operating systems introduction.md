@@ -1,5 +1,5 @@
 # Operating Systems
-## Operating system Basics
+ Operating system Basics
   Operating systems consist of standardized code for:
   Operating systems can have more than one environment. The first environment, the command-line interface (or CLI), is an environment where the user can type commands. The second environment is known as a graphical user interface, or a graphic shell. These environments provide menus, links, buttons, and fields that help users manage the operating system.
 
